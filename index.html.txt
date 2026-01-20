@@ -1,0 +1,6 @@
+index.html
+services.html
+about.html
+contact.html
+css/
+js/ (optional)
